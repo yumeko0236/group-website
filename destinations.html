@@ -88,24 +88,34 @@
             padding-bottom: 10px;
         }
         .team-grid {
-            display: flex;
-            flex-wrap: wrap;
-           justify-content: center;
-            gap: 20px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px
         }
         .team-card {
             background-color: #333;
             padding: 20px;
             border-radius: 10px;
-            text-align: center;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 30px;
+            text-align: left;
         }
         .team-card img{
-            width: 100px;
-            height: 100px;
-            border-radius: 50%;
+            width: 40%;
+            height: auto;
+            max-height: 250px;
+            border-radius: 10px;
             object-fit: cover;
-            margin-bottom: 10px;
+            
             border: 2px solid #ff0055;
+        }
+        .card-text {
+            flex : 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
         }
         footer{
             background-color: #111;
@@ -127,6 +137,13 @@
                 flex-direction: column;
                 gap: 15px
             }
+            .team-card{
+                flex-direction: column;
+                text-align: center; 
+            }
+            .team-card img{
+                width: 100%;
+            }
 
         }
     </style>
@@ -136,31 +153,39 @@
             <a href="index.html">Home</a>
             <a href="destinations.html">Destinations</a>
             <a href="food.html">Food and Culture</a>
-            <a href="travel.html".html>Travel Guide</a>
+            <a href="travel.html">Travel Guide</a>
             <a href="contact.html">Contact</a>
         </nav>
         <div class="container">
             <h2 class="section-title">Places to visit</h2>
             <div class="team-grid">
                 <div class="team-card">
-                    <img src="images.png" alt="placeholder">
-                    <h3>Placehold</h3>
-                    <p>placehold</p>
+                    <img src="Lawud Café.jpeg" alt="Lawud Café">
+                    <div class="card-text">
+                    <h3>Lawud Café</h3>
+                    <p>Into coffee? Lawud Café is the perfect relaxing stop, serving authentic, creamy, and delicious local coffee.</p>
+                    </div>
                     </div>
                     <div class="team-card">
-                        <img src="images.png" alt="placehold">
-                        <h3>text</h3>
-                        <p>holdertext</p>
+                        <img src="spring resort.jpeg" alt="Masosu Spring Resort">
+                        <div class="card-text">
+                        <h3>Masosu Spring Resort</h3>
+                        <p>Beat the summer heat at Masosu Spring Resort! Enjoy a refreshing swim in their natural, ice cold spring water the perfect relaxing getaway.</p>
+                        </div>
                     </div>
                     <div class="team-card">
-                        <img src="images.png" alt="text">
-                        <h3>another text</h3>
-                        <p>moretext</p>
+                        <img src="inoragan.jpeg" alt="Inorogan Chapel">
+                        <div class="card-text">
+                        <h3>Inorogan Chapel</h3>
+                        <p>Step back in time at Inorogan Chapel. This historical hilltop shrine offers a peaceful atmosphere and a stunning view of the city.</p>
+                        </div>
                     </div>
                     <div class="team-card">
-                        <img src="images.png" alt="text">
-                        <h3>hahamoretext</h3>
-                        <p>text</p>
+                        <img src="mount asog.jpg" alt="Mount Asog">
+                        <div class="card-text">
+                        <h3>Mount Asog, Sitio Illian Trail</h3>
+                        <p>Up for an adventure? Hike the Ilian Trail and experience an unforgettable view from the top of Mount Iriga.</p>
+                        </div>
                     </div>
                     </div>
                     </div>

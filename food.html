@@ -1,7 +1,6 @@
 <!DOCTYPE html>
-<html>
-    <head>
-    <title> Destinations </title>
+<html><head>
+    <title> Food and Culture </title>
     <style>
         body {
             background-color: #222;
@@ -88,24 +87,34 @@
             padding-bottom: 10px;
         }
         .team-grid {
-            display: flex;
-            flex-wrap: wrap;
-           justify-content: center;
-            gap: 20px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px
         }
         .team-card {
             background-color: #333;
             padding: 20px;
             border-radius: 10px;
-            text-align: center;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 30px;
+            text-align: left;
         }
         .team-card img{
-            width: 100px;
-            height: 100px;
-            border-radius: 50%;
+            width: 40%;
+            height: auto;
+            max-height: 250px;
+            border-radius: 10px;
             object-fit: cover;
-            margin-bottom: 10px;
+            
             border: 2px solid #ff0055;
+        }
+        .card-text {
+            flex : 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
         }
         footer{
             background-color: #111;
@@ -127,6 +136,13 @@
                 flex-direction: column;
                 gap: 15px
             }
+            .team-card{
+                flex-direction: column;
+                text-align: center; 
+            }
+            .team-card img{
+                width: 100%;
+            }
 
         }
     </style>
@@ -141,38 +157,44 @@
         </nav>
         <div class="container">
             <h2 class="section-title">Food and Culture</h2>
-            <p style="text-align: center; max-width: 800px; margin: 0 auto 30px auto;">
-                city is not just about the: placeholder concise paragraph
-            </p>
             <div class="team-grid">
                 <div class="team-card">
-                    <img src="images.png" alt="placeholder">
-                    <h3>Placehold</h3>
-                    <p>placehold</p>
+                    <img src="katnga.jpg" alt="Gulay na Katnga">
+                    <div class="card-text">
+                    <h3>Gulay na Katnga</h3>
+                    <p>Is the Local Term for Laing Taro Leaves Cooked in Coconut Milk in the Bicol Region, Specifically in the Rinconada Area (such as Iriga City).</p>
+                    </div>
                     </div>
                     <div class="team-card">
-                        <img src="images.png" alt="placehold">
-                        <h3>text</h3>
-                        <p>holdertext</p>
+                        <img src="Santol.jpg" alt="Gulay na Santol">
+                        <div class="card-text">
+                        <h3>Gulay na Santol</h3>
+                        <p>Is a Traditional Filipino Dish from Southern Luzon (Specifically from Quezon, Laguna, and the Bicol Region).</p>
+                        </div>
                     </div>
                     <div class="team-card">
-                        <img src="images.png" alt="text">
-                        <h3>another text</h3>
-                        <p>moretext</p>
+                        <img src="Tinagba Festival.png" alt="Tinagba Festival">
+                        <div class="card-text">
+                        <h3>Tinagba Festival</h3>
+                        <p>The Tinagba Festival is an Annual Harvest and Thanksgiving Festival held every February 11 in Iriga City, Camarines Sur, coinciding with the Feast of Our Lady of Lourdes.</p>
+                        </div>
                     </div>
                     <div class="team-card">
-                        <img src="images.png" alt="text">
-                        <h3>hahamoretext</h3>
-                        <p>text</p>
+                        <img src="Mount Asog.png" alt="Mount Iriga">
+                        <div class="card-text">
+                        <h3>Mount Asog</h3>
+                        <p>Also known as Mount Iriga is a Dormant Andesitic Stratovolcano Located in Iriga City and Buhi, Camarines Sur, in the Bicol Region of the Philippines.</p>
+                    </div>
+                    </div>
                     </div>
                     </div>
                     </div>
                 
                     <footer>
-                <p>&copy; 2026 placeholder city. all right placeholder.</p>
+                <p>&copy; 2026 Discover Iriga City. All rights reserved.</p>
             </footer>
 
         
-    </body>
+    
 
-</html>
+</div></body></html>
